@@ -33,6 +33,50 @@ body.sticky-bottom-footer {
   max-width: v.$max-content-width;
 }
 
+// A quieter, editorial presentation for personal-site pages.
+.post > .post-header {
+  margin-bottom: 2.25rem;
+
+  .post-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(2.35rem, 5vw, 3.4rem);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+
+  }
+
+  &::after {
+    display: block;
+    width: 2.75rem;
+    height: 3px;
+    margin-top: 1rem;
+    background: var(--global-theme-color);
+    content: '';
+  }
+}
+
+.post > article {
+  font-size: 1.04rem;
+  line-height: 1.75;
+
+  p { margin-bottom: 1.25rem; }
+  li { margin-bottom: 0.35rem; }
+}
+
+.project-entry {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  p { margin: 0 !important; }
+  strong { font-weight: 600; }
+}
+
+@media (max-width: 575.98px) {
+  .post > .post-header { margin-bottom: 1.6rem; }
+  .post > article { font-size: 1rem; line-height: 1.65; }
+}
+
 // Profile
 .profile {
   img {
